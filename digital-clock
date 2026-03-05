@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1 id="clock"></h1>
+
+<script>
+setInterval(function(){
+let time=new Date().toLocaleTimeString();
+document.getElementById("clock").innerHTML=time;
+},1000);
+</script>
+
+</body>
+</html>
